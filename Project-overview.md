@@ -1,3 +1,7 @@
+Meetings:
+
+## 22.03.2020r.
+
 Plan of the first meeting:
 - discussion of the project ideas,
 - to establish the technology,
