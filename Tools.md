@@ -1,3 +1,3 @@
-- Lucidchart
-- Github
-- Microsoft Teams
+- Lucidchart - It is a tool for modeling and drawing diagrams and charts. It was used to create a database model,
+- Github - website using the Git version control system. Enables free hosting of open source projects and private repositories. Github was the main programming tool used in our project,
+- Microsoft Teams - it is a cloud-based Internet service that contains a set of tools and services for communication and teamwork. It combines with other services from the Microsoft form. In our project, this tool was used to create meeting plans, communication and to check activities in the project.
