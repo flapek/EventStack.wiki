@@ -7,6 +7,5 @@
 - Net Core
 - RestApi
 - Razor
-- Microsoft Teams
-- Lucidchart
+
 
