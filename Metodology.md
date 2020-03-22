@@ -1,1 +1,2 @@
-Here will be a description of the methodology
+- TDD
+- Agile
