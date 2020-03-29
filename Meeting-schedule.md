@@ -16,5 +16,5 @@ https://drive.google.com/drive/folders/1C4cPN5iXeNRt2AMVH9y2-3ou2ZBFTHKS?usp=sha
 ## 29.03.2020r.
 
 Plan of the second meeting:
-
+- preliminary design of the website layout,
 Screens for the authenticity of the meeting:
