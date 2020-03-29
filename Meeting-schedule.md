@@ -17,5 +17,7 @@ https://drive.google.com/drive/folders/1C4cPN5iXeNRt2AMVH9y2-3ou2ZBFTHKS?usp=sha
 
 Plan of the second meeting:
 - preliminary design of the website layout,
+- setting out a plan for further action
+- source code check
 
 Screens for the authenticity of the meeting:
