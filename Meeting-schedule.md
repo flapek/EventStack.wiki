@@ -12,3 +12,9 @@ Plan of the first meeting:
 
 Screens for the authenticity of the meeting:
 https://drive.google.com/drive/folders/1C4cPN5iXeNRt2AMVH9y2-3ou2ZBFTHKS?usp=sharing
+
+## 29.03.2020r.
+
+Plan of the second meeting:
+
+Screens for the authenticity of the meeting:
