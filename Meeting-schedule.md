@@ -21,3 +21,4 @@ Plan of the second meeting:
 - source code check
 
 Screens for the authenticity of the meeting:
+https://drive.google.com/open?id=194906zz418aDpRbi6fIiUC0TBVYQsUS6
