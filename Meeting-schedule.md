@@ -22,3 +22,10 @@ Plan of the second meeting:
 
 Screens for the authenticity of the meeting:
 https://drive.google.com/open?id=194906zz418aDpRbi6fIiUC0TBVYQsUS6
+
+## 01.04.2020r.
+
+Plan of the third meeting:
+- working with a database
+
+Screens for the authenticity of the meeting:
