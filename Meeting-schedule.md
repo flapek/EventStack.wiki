@@ -17,8 +17,8 @@ https://drive.google.com/drive/folders/1C4cPN5iXeNRt2AMVH9y2-3ou2ZBFTHKS?usp=sha
 
 Plan of the second meeting:
 - preliminary design of the website layout,
-- setting out a plan for further action
-- source code check
+- setting out a plan for further action,
+- source code check.
 
 Screens for the authenticity of the meeting:
 https://drive.google.com/open?id=194906zz418aDpRbi6fIiUC0TBVYQsUS6
@@ -26,6 +26,7 @@ https://drive.google.com/open?id=194906zz418aDpRbi6fIiUC0TBVYQsUS6
 ## 01.04.2020r.
 
 Plan of the third meeting:
-- working with a database
+- working with a database,
+- crud.
 
 Screens for the authenticity of the meeting:
