@@ -29,4 +29,4 @@ Plan of the third meeting:
 - working with a database,
 - crud.
 
-Screens for the authenticity of the meeting:
+Screens for the authenticity of the meeting: https://drive.google.com/drive/folders/1wDWtli25tw4oKzy8v9wHLSIG0xkwrRe2?usp=sharing
