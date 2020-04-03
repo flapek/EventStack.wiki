@@ -34,6 +34,7 @@ Screens for the authenticity of the meeting: https://drive.google.com/drive/fold
 ## 03.04.2020r.
 
 Plan of the fourth meeting:
-- continued working with crud.
+- continued working with crud,
+- filling in the file with the requirements for the project and the selected technology.
 
 Screens for the autenticity of the meeting: 
