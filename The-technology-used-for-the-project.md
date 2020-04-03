@@ -8,6 +8,6 @@
 - RestApi - the method of its implementation was defined by Roy Fielding in his dissertation of 200 years. It was designed to use existing protocols in communication between devices - no additional libraries are needed. REST is not a framework, it is a collection of some good programming practices,
 - NUnit - this is an open source framework for creating unit tests in the .NET platform. It is used to validate and verify the performance of classes and methods. It is written in C#,
 - ASP.NET Razor - this is the ASP.NET programming syntax used to create dynamic web pages using the C# programming language. It was released for Visual Studio 2010 in January 2011. It is a simple mechanism to display syntax and allows to use HTML code. Its idea is to provide optimized syntax to generate HTML code,
-- Moq Framework - 
-- Fluent Assertions Framework - 
+- Moq - 
+- Fluent Assertions - 
 
