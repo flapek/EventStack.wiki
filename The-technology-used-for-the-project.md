@@ -6,7 +6,7 @@
 - MongoDB - open, non-relative database management system. The first stable version was released in 2009. Data in the database are stored as BSON style documents (binary JSON). It has an easy scaling language and a flexible data model and a simple query language - MongoDB Query.
 - Net Core - this is open source software developed and released in 2016 by Microsoft. It allows to create and run highly efficient applications on Windows, Linux and macOS platforms. It allows to create software for applications designed for cloud computing and IoT., as well as back-end applications using MVC template. Programs based on .NET Core can be written based on C#, F# and Visual Basic,
 - RestApi - the method of its implementation was defined by Roy Fielding in his dissertation of 200 years. It was designed to use existing protocols in communication between devices - no additional libraries are needed. REST is not a framework, it is a collection of some good programming practices,
-- NUnit - 
+- NUnit - this is an open source framework for creating unit tests in the .NET platform. It is used to validate and verify the performance of classes and methods. It is written in C#,
 - Razor - 
 - Moq Framework - 
 - Fluent Assertions Framework - 
