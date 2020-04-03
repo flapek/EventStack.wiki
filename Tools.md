@@ -1,5 +1,5 @@
 - Lucidchart - it is a tool for modeling and drawing diagrams and charts. It was used to create a database model,
 - Github - website using the Git version control system. Enables free hosting of open source projects and private repositories. Github was the main programming tool used in our project,
 - Microsoft Teams - it is a cloud-based Internet service that contains a set of tools and services for communication and teamwork. It combines with other services from the Microsoft form. In our project, this tool was used to create meeting plans, communication and to check activities in the project,
-- Microsoft Planner,
-- Adobe XD.
+- Microsoft Planner - it is a service created within Office 365, which enables to work together on the same tasks and facilitates the organization of the project. You can organize tasks, share files and report on your progress,
+- Adobe XD - it is a tool developed and published by Adobe. It is used to create interactive prototypes of mobile applications and websites. It can be used to create sketches of applications, projects and prototypes, and then share them with the team.
