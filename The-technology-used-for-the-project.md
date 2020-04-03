@@ -7,7 +7,7 @@
 - Net Core - this is open source software developed and released in 2016 by Microsoft. It allows to create and run highly efficient applications on Windows, Linux and macOS platforms. It allows to create software for applications designed for cloud computing and IoT., as well as back-end applications using MVC template. Programs based on .NET Core can be written based on C#, F# and Visual Basic,
 - RestApi - the method of its implementation was defined by Roy Fielding in his dissertation of 200 years. It was designed to use existing protocols in communication between devices - no additional libraries are needed. REST is not a framework, it is a collection of some good programming practices,
 - NUnit - this is an open source framework for creating unit tests in the .NET platform. It is used to validate and verify the performance of classes and methods. It is written in C#,
-- Razor - 
+- ASP.NET Razor - this is the ASP.NET programming syntax used to create dynamic web pages using the C# programming language. It was released for Visual Studio 2010 in January 2011. It is a simple mechanism to display syntax and allows to use HTML code. Its idea is to provide optimized syntax to generate HTML code,
 - Moq Framework - 
 - Fluent Assertions Framework - 
 
