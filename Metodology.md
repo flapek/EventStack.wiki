@@ -7,3 +7,11 @@ TDD life cycle:
 	- code refactoring,
 	- repeat the cycle.
 - Agile
+A method of agile optics manufacturing. It was developed in 2011. By producing software and helping others in this area, better ways of doing this work are discovered.
+ This translates into:
+	- people and interactions over processes and tools,
+	- working software over extensive documentation,
+	- cooperation with the client beyond formal arrangements,
+	- responding to changes over and above following the plan.
+
+Translated with www.DeepL.com/Translator (free version)
