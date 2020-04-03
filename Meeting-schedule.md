@@ -30,3 +30,10 @@ Plan of the third meeting:
 - crud.
 
 Screens for the authenticity of the meeting: https://drive.google.com/drive/folders/1wDWtli25tw4oKzy8v9wHLSIG0xkwrRe2?usp=sharing
+
+## 03.04.2020r.
+
+Plan of the fourth meeting:
+- continued working with crud.
+
+Screens for the autenticity of the meeting: 
