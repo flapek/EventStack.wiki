@@ -13,5 +13,3 @@ A method of agile optics manufacturing. It was developed in 2011. By producing s
 	- working software over extensive documentation,
 	- cooperation with the client beyond formal arrangements,
 	- responding to changes over and above following the plan.
-
-Translated with www.DeepL.com/Translator (free version)
