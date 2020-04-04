@@ -9,5 +9,5 @@
 - NUnit - this is an open source framework for creating unit tests in the .NET platform. It is used to validate and verify the performance of classes and methods. It is written in C#,
 - ASP.NET Razor - this is the ASP.NET programming syntax used to create dynamic web pages using the C# programming language. It was released for Visual Studio 2010 in January 2011. It is a simple mechanism to display syntax and allows to use HTML code. Its idea is to provide optimized syntax to generate HTML code,
 - Moq - framework built from scratch based on lambda expressions. Currently it is one of the most popular frameworks to build atrap in .NET. One of its assumptions is a short learning path. Compared to its predecessors, Moq has everything simplified into one type - mock,
-- Fluent Assertions - 
-
+- Fluent Assertions - this is a set of .NET extension methods that allow you to more naturally determine the expected TDD or BDD unit test result. It supports many different unit test frameworks,
+- Swagger - it is an open source framework created in 2011 by Tony Tam, which helps developers build, design and use RESTful Internet services. Swagger includes a set of tools and support for automated documentation, code generation and basic test creation.
