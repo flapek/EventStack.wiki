@@ -38,3 +38,11 @@ Plan of the fourth meeting:
 - filling in the file with the requirements for the project and the selected technology.
 
 Screens for the autenticity of the meeting: https://drive.google.com/drive/folders/17vdvBqXD4HjTa94vk6Xj6YmlIjbA3iXf?usp=sharing
+
+## 05.04.2020r.
+
+Plan of the fifth meeting:
+- 
+- 
+
+Screens for the autenticity of the meeting:
