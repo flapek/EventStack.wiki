@@ -11,4 +11,7 @@ TDD life cycle:
 	- working software over extensive documentation,
 	- cooperation with the client beyond formal arrangements,
 	- responding to changes over and above following the plan.
-- Repository- this is one of the most common design patterns and every programmer has encountered it at least once. It is a separation between the application layer domain and the persistence layer. The repository provides a collection interface to access data stored in a database, file system or external service. The data is returned in the form of objects.
+- Repository- this is one of the most common design patterns and every programmer has encountered it at least once. It is a separation between the application layer domain and the persistence layer. The repository provides a collection interface to access data stored in a database, file system or external service. The data is returned in the form of objects,
+- Optional template in ASP.NET Core - this pattern uses classes to represent groups of related settings. When you isolate configurations in separate classes, the option pattern will ensure that your application complies with the two most important rules of software engineering:
+o Interface splitting rules,
+o Separation of problems.
