@@ -41,6 +41,7 @@ Screens for the autenticity of the meeting: https://drive.google.com/drive/folde
 
 ## 05.04.2020r.
 
-
+Plan of the fifth meeting:
+- discussing the next steps for next week.
 
 Screens for the autenticity of the meeting:
