@@ -45,3 +45,11 @@ Plan of the fifth meeting:
 - discussing the next steps for next week.
 
 Screens for the autenticity of the meeting: https://drive.google.com/drive/folders/10-1dYKzv6zFdBeP3wPsYqkHwUc6T7TSH?usp=sharing
+
+## 13.04.2020r.
+
+Plan of the fifth meeting:
+- discussing the next steps for next week,
+- creation of website layouts
+
+Screens for the autenticity of the meeting: 
