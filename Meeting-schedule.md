@@ -53,4 +53,4 @@ Plan of the sixth meeting:
 - creation of website layouts,
 - writing the postman into the tools you use and describing how it works in the Wiki
 
-Screens for the autenticity of the meeting: 
+Screens for the autenticity of the meeting: https://drive.google.com/drive/folders/1OqtFtj8E3Y6fiZsIPd6flB4eMrhGAY9v?usp=sharing
