@@ -48,8 +48,9 @@ Screens for the autenticity of the meeting: https://drive.google.com/drive/folde
 
 ## 13.04.2020r.
 
-Plan of the fifth meeting:
+Plan of the sixth meeting:
 - discussing the next steps for next week,
-- creation of website layouts
+- creation of website layouts,
+- writing the postman into the tools you use and describing how it works in the Wiki
 
 Screens for the autenticity of the meeting: 
