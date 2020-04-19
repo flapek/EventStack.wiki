@@ -54,3 +54,12 @@ Plan of the sixth meeting:
 - writing the postman into the tools you use and describing how it works in the Wiki
 
 Screens for the autenticity of the meeting: https://drive.google.com/drive/folders/1OqtFtj8E3Y6fiZsIPd6flB4eMrhGAY9v?usp=sharing
+
+## 19.04.2020r.
+
+Plan of the seventh meeting:
+- discussing the next steps for next week,
+- creation of website layouts,
+- application testing
+
+Screens for the autenticity of the meeting: 
