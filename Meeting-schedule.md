@@ -62,4 +62,4 @@ Plan of the seventh meeting:
 - creation of website layouts,
 - application testing
 
-Screens for the autenticity of the meeting: 
+Screens for the autenticity of the meeting: https://drive.google.com/drive/folders/1luyPEIP2QtJl0LVEwKmHn2CsheQycjA6?usp=sharing
