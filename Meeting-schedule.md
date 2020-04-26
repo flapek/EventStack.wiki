@@ -69,6 +69,6 @@ Screens for the autenticity of the meeting: https://drive.google.com/drive/folde
 Plan of the seventh meeting:
 - discussing the next steps for next week,
 - creation of website layouts,
-- Creating a document for automation
+- creating a document for automation
 
 Screens for the autenticity of the meeting: https://drive.google.com/drive/folders/1g0XNlEAxzRdCoUt1uACX-F8C2dtaxrgw?usp=sharing
