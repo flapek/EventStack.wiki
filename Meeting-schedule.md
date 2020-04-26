@@ -63,3 +63,12 @@ Plan of the seventh meeting:
 - application testing
 
 Screens for the autenticity of the meeting: https://drive.google.com/drive/folders/1luyPEIP2QtJl0LVEwKmHn2CsheQycjA6?usp=sharing
+
+## 26.04.2020r.
+
+Plan of the seventh meeting:
+- discussing the next steps for next week,
+- creation of website layouts,
+- application testing
+
+Screens for the autenticity of the meeting: 
