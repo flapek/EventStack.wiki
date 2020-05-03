@@ -75,9 +75,9 @@ Screens for the autenticity of the meeting: https://drive.google.com/drive/folde
 
 ## 03.05.2020r.
 
-Plan of the eigth meeting:
-- discussing the next steps for next week,
-- creation of website layouts,
-- creating a document for automation
+Plan of the ninth meeting (03.05.2020):
+- Discussion of next week's tasks
+- Creating a page layout
+- Creation of documents for unit tests
 
 Screens for the autenticity of the meeting: https://drive.google.com/open?id=1HyDrSq5zmuJcK41shCXlMOk-QcrdDha1
