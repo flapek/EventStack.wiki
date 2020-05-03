@@ -66,9 +66,18 @@ Screens for the autenticity of the meeting: https://drive.google.com/drive/folde
 
 ## 26.04.2020r.
 
-Plan of the seventh meeting:
+Plan of the eigth meeting:
 - discussing the next steps for next week,
 - creation of website layouts,
 - creating a document for automation
 
 Screens for the autenticity of the meeting: https://drive.google.com/drive/folders/1g0XNlEAxzRdCoUt1uACX-F8C2dtaxrgw?usp=sharing
+
+## 03.05.2020r.
+
+Plan of the eigth meeting:
+- discussing the next steps for next week,
+- creation of website layouts,
+- creating a document for automation
+
+Screens for the autenticity of the meeting: https://drive.google.com/open?id=1HyDrSq5zmuJcK41shCXlMOk-QcrdDha1
