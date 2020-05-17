@@ -81,3 +81,10 @@ Plan of the ninth meeting (03.05.2020):
 - Creation of documents for unit tests
 
 Screens for the autenticity of the meeting: https://drive.google.com/open?id=1HyDrSq5zmuJcK41shCXlMOk-QcrdDha1
+
+## 17.05.2020r.
+
+Plan of the tenth meeting (17.05.2020):
+- 
+
+Screens for the autenticity of the meeting: 
