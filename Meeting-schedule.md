@@ -85,6 +85,7 @@ Screens for the autenticity of the meeting: https://drive.google.com/open?id=1Hy
 ## 17.05.2020r.
 
 Plan of the tenth meeting (17.05.2020):
-- 
+- discussing the next steps for next week
+- check all tests
 
 Screens for the autenticity of the meeting: 
