@@ -89,3 +89,11 @@ Plan of the tenth meeting (17.05.2020):
 - check all tests
 
 Screens for the autenticity of the meeting: 
+
+## 23.05.2020r.
+
+Plan of the eleventh meeting (23.05.2020):
+- discussing the next steps for next week
+- 
+
+Screens for the autenticity of the meeting: 
