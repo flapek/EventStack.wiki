@@ -96,4 +96,4 @@ Plan of the eleventh meeting (23.05.2020):
 - discussing the next steps for next week
 - Continuation of the website layout
 
-Screens for the autenticity of the meeting: 
+Screens for the autenticity of the meeting: https://drive.google.com/drive/folders/1eQQ8G3Fjys00o73Ia4Zt7H8aFvAiZ000
