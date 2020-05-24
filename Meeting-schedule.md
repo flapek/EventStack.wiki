@@ -88,12 +88,12 @@ Plan of the tenth meeting (17.05.2020):
 - discussing the next steps for next week
 - check all tests
 
-Screens for the autenticity of the meeting: 
+Screens for the autenticity of the meeting: https://drive.google.com/drive/folders/1843uhUWC87e1NZvxpdt9ZZBP7zwLkE19?usp=sharing
 
 ## 23.05.2020r.
 
 Plan of the eleventh meeting (23.05.2020):
 - discussing the next steps for next week
-- 
+- Continuation of the website layout
 
 Screens for the autenticity of the meeting: 
